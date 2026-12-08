@@ -131,6 +131,8 @@ The app adds a `location` block with the coordinates it found for the city. Edit
 | Hover, light taskbar | <img src="docs/tip-light.png" alt="The same popup in the light theme" width="300"> |
 | With a calendar: the next event | <img src="docs/strip-calendar.png" alt="Weather, then 15:30 Dentist" width="290"> |
 | The same on a light taskbar | <img src="docs/strip-calendar-light.png" alt="The same strip on a light taskbar" width="290"> |
+| `calendarStyle: "icon"`: a calendar icon instead of the event (hover for the agenda) | <img src="docs/strip-calendar-icon.png" alt="Weather, then a small calendar icon" width="190"> |
+| The same on a light taskbar | <img src="docs/strip-calendar-icon-light.png" alt="The calendar icon on a light taskbar" width="190"> |
 | `showWeather: false`, nothing left today | <img src="docs/strip-calendar-only.png" alt="Tomorrow, Ana's birthday" width="190"> |
 | Hover on the calendar | <img src="docs/tip-calendar.png" alt="The month grid with today on a blue disc and dots under the days with events, then eight events and plus 7 more" width="300"> |
 | The same, light taskbar | <img src="docs/tip-calendar-light.png" alt="The calendar popup in the light theme" width="300"> |

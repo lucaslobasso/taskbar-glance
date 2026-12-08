@@ -146,6 +146,8 @@ SHOTS = {
     'strip-calendar.png': ('strip', 'cal', []),
     'strip-calendar-light.png': ('strip', 'cal', ['light']),
     'strip-calendar-only.png': ('strip', 'cal', ['noweather', f'now={DAY}T17:00']),
+    'strip-calendar-icon.png': ('strip', 'cal', ['calicon']),
+    'strip-calendar-icon-light.png': ('strip', 'cal', ['calicon', 'light']),
     'tip-calendar.png': ('caltip', 'cal', []),
     'tip-calendar-light.png': ('caltip', 'cal', ['light']),
 }
